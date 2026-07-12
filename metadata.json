@@ -1,0 +1,6 @@
+{
+  "name": "MCMPDL",
+  "description": "The supreme marketplace catalog for Minecraft, featuring shaders, addons, texture packs, and skins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
